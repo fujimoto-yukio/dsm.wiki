@@ -16,7 +16,7 @@ DSM Workbenchは以下の5つの画面機能で構成されており、二値型
 - セル編集モードでは、DSM要素の定義、属性編集とDSM要素間のフィード値を編集することができます。
 - マトリックス編集・解析モードでは、DSM行列に対する移動、並び替え、部分抽出等の操作と、DSMの順序付けやコミュニティ分析等の解析を行います。
 
-<table><tr>
+<table border="0"><tr>
 <td><img width="556" alt="DSM_Editor_bin" src="https://github.com/user-attachments/assets/894513b5-b28a-4f45-8413-3804e933b9d2"></td>
 <td><img width="556" alt="DSM_Editor_num" src="https://github.com/user-attachments/assets/2244cb21-0daa-4d2f-88b8-2d754968d7f7"></td>
 </tr></table>
