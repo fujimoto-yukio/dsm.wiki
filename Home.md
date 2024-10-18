@@ -4,8 +4,10 @@
 
 <table>
 <tr><td>画面名</td><td>主な機能</td></tr>
-<tr><td>DSM Workbench<p>
-        <img width="350" alt="DSM_Workbench" src="https://github.com/user-attachments/assets/3a5b1046-a1e1-4e39-becb-4f85d694ca28"></td>
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/DSM-Workbench#機能概要">
+        DSM Workbench<p>
+        <img width="350" alt="DSM_Workbench" src="https://github.com/user-attachments/assets/3a5b1046-a1e1-4e39-becb-4f85d694ca28">
+        </a></td>
     <td><ul>
         <li>アプリケーションを起動すると、最初に表示される画面です。
         <li>DSMの種類を指定して、新規のDSMを編集するためのDSM Editorを起動することができます。
