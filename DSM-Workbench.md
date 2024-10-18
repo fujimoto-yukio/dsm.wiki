@@ -5,4 +5,5 @@
 - DSMファイルを指定して、Graph Visualizerを起動することができます。
 - 最近使用したファイルをダブルクリックして、DSM Editorを起動します。
 
+## 画面イメージ
 <img width="500" alt="DSM_Workbench" src="https://github.com/user-attachments/assets/3a5b1046-a1e1-4e39-becb-4f85d694ca28">
