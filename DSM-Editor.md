@@ -16,7 +16,8 @@
 - DSMとしてのシーケンシング(順序付け)やコミュニティ分析等の解析機能も利用できます。
 
 ## 画面イメージ
-#### 二値型(Binary)
+#### 二値型(Binary)　セル編集モード、マトリックス編集・解析モード
 <img width="600" alt="DSM_Editor_bin2" src="https://github.com/user-attachments/assets/22edace1-02f8-4c4e-97bd-e8e6dfe1df38">
-#### 数値型(Numeric)
+
+#### 数値型(Numeric)　セル編集モード、マトリックス編集・解析モード
 <img width="600" alt="DSM_Editor_num2" src="https://github.com/user-attachments/assets/5eb1679c-90db-4b8f-beed-bf4806ea52de">
