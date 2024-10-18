@@ -4,18 +4,20 @@
 
 <table>
 <tr><td>画面名</td><td>主な機能</td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/DSM-Workbench#機能概要">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/DSM-Workbench">
         DSM Workbench<p>
         <img width="350" alt="DSM_Workbench" src="https://github.com/user-attachments/assets/3a5b1046-a1e1-4e39-becb-4f85d694ca28">
-        </a></td>
+    </a></td>
     <td><ul>
         <li>アプリケーションを起動すると、最初に表示される画面です。
         <li>DSMの種類を指定して、新規のDSMを編集するためのDSM Editorを起動することができます。
         <li>ファイルを指定してDSM Editorを起動することができます。
         <li>ファイルを指定してGraph Visualizerを起動することができます。
 </ul></td></tr>
-<tr><td>DSM Editor<p>
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/DSM-Editor">
+        DSM Editor<p>
         <img width="400" alt="DSM_Editor" src="https://github.com/user-attachments/assets/656d6380-f8f2-459b-8b35-56acef66148f">
+    </a></td>
     <td><ul>
         <li>DSMの編集と分析を行うための画面です。
         <li>二値型(Binary)と数値型(Numeric)の2つのDSM形式を取り扱います。
