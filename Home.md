@@ -1,7 +1,7 @@
 ## DSM Workbench機能概要
 DSM Workbenchは以下の5つの画面機能で構成されており、二値型（Binary）と数値型（Numeric）の2種類のDSMを扱うことができます。
 
-### DSM Workbench
+### DSM Workbench [機能説明](https://github.com/fujimoto-yukio/dsm/wiki/DSM-Workbench)
 - アプリケーションを起動すると、最初に表示される画面です。
 - DSMの種類を指定して、新規のDSMを編集するためのDSM Editorを起動することができます。
 - ファイルを指定してDSM Editorを起動することができます。
