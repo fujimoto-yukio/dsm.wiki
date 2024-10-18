@@ -1,4 +1,4 @@
-## 機能概要
+## DSM Workbench機能概要
 DSM Workbenchは以下の5つの画面機能で構成されており、二値型（Binary）と数値型（Numeric）の2種類のDSMを扱うことができます。
 
 ### DSM Workbench
