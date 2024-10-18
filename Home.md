@@ -20,6 +20,7 @@ DSM Workbenchは以下の5つの画面機能で構成されており、二値型
 <td><img width="556" alt="DSM_Editor_bin" src="https://github.com/user-attachments/assets/894513b5-b28a-4f45-8413-3804e933b9d2"></td>
 <td><img width="556" alt="DSM_Editor_num" src="https://github.com/user-attachments/assets/2244cb21-0daa-4d2f-88b8-2d754968d7f7"></td>
 </tr></table>
+<img width="400" alt="DSM_Editor_bin" src="https://github.com/user-attachments/assets/894513b5-b28a-4f45-8413-3804e933b9d2">　<img width="400" alt="DSM_Editor_num" src="https://github.com/user-attachments/assets/2244cb21-0daa-4d2f-88b8-2d754968d7f7">
 
 ### Graph Visualizer
 - DSM Editorで作成したDSMをネットワーク・グラフに描画します。
