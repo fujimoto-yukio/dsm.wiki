@@ -6,7 +6,7 @@ DSM Workbenchは以下の5つの画面機能で構成されており、二値型
 - DSMの種類を指定して、新規のDSMを編集するためのDSM Editorを起動することができます。
 - ファイルを指定してDSM Editorを起動することができます。
 - ファイルを指定してGraph Visualizerを起動することができます。
-[-> 機能説明](https://github.com/fujimoto-yukio/dsm/wiki/DSM-Workbench)
+- [-> 機能説明](https://github.com/fujimoto-yukio/dsm/wiki/DSM-Workbench)
 
 <img width="356" alt="DSM_Workbench" src="https://github.com/user-attachments/assets/3a5b1046-a1e1-4e39-becb-4f85d694ca28">
 
