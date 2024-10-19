@@ -25,7 +25,7 @@
         <li>セル編集モードでは、DSM要素の定義、属性編集とDSM要素間のフィード値を編集することができます。
         <li>マトリックス編集・解析モードでは、DSM行列に対する移動、並び替え、部分抽出等の操作と、DSMの順序付けやコミュニティ分析等の解析を行います。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/Graph-Visualizer">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/3.-Graph-Visualizer">
         Graph Visualizer<p>
         <img width="350" alt="JUNG_Visualizer" src="https://github.com/user-attachments/assets/8f05070c-a52c-4224-90fc-a001fe77272f">
     </a></td>
@@ -33,7 +33,7 @@
         <li>DSM Editorで作成したDSMをネットワーク・グラフに描画します。
         <li>JUNC VisualizerとSmartGraph Visualizerの2種類のグラフ描画形式を選択することができます。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/3.-Preference-Dialog">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/4.-Preference-Dialog">
         Preference Dialog<p>
         <img width="400" alt="Preference" src="https://github.com/user-attachments/assets/58597c70-de6f-4052-898e-ba124dfcac75">
     </a></td>
@@ -41,7 +41,7 @@
         <li>DSM Workbenchの各種設定値を管理します。
         <li> 設定値はユーザ毎に保存されます。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/4.-Information-Dialog">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/5.-Information-Dialog">
         Information Dialog<p>
         <img width="400" alt="Information" src="https://github.com/user-attachments/assets/00e38c36-ec01-447a-8cfa-1825395ae448">
     </a></td>
