@@ -4,7 +4,7 @@
 
 <table>
 <tr><td>画面名</td><td>主な機能</td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/DSM-Workbench">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/1.-DSM-Workbench">
         DSM Workbench<p>
         <img width="350" alt="DSM_Workbench" src="https://github.com/user-attachments/assets/3a5b1046-a1e1-4e39-becb-4f85d694ca28">
     </a></td>
@@ -14,7 +14,7 @@
         <li>ファイルを指定してDSM Editorを起動することができます。
         <li>ファイルを指定してGraph Visualizerを起動することができます。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/DSM-Editor">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/2.-DSM-Editor">
         DSM Editor<p>
         <img width="400" alt="DSM_Editor" src="https://github.com/user-attachments/assets/656d6380-f8f2-459b-8b35-56acef66148f">
     </a></td>
@@ -33,7 +33,7 @@
         <li>DSM Editorで作成したDSMをネットワーク・グラフに描画します。
         <li>JUNC VisualizerとSmartGraph Visualizerの2種類のグラフ描画形式を選択することができます。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/Preference-Dialog">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/3.-Preference-Dialog">
         Preference Dialog<p>
         <img width="400" alt="Preference" src="https://github.com/user-attachments/assets/58597c70-de6f-4052-898e-ba124dfcac75">
     </a></td>
@@ -41,7 +41,7 @@
         <li>DSM Workbenchの各種設定値を管理します。
         <li> 設定値はユーザ毎に保存されます。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/Information-Dialog">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/4.-Information-Dialog">
         Information Dialog<p>
         <img width="400" alt="Information" src="https://github.com/user-attachments/assets/00e38c36-ec01-447a-8cfa-1825395ae448">
     </a></td>
