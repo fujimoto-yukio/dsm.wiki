@@ -1,5 +1,5 @@
 ## DSM Workbenchの概要
- DSM WorkbenchはDSM (Design Structure Matrix) の編集と分析を行うためのツールで、二値型(Binary)と数値型(Numeric)の2種類のDSMを扱います。<br>
+ **DSM Workbench** は、DSM (Design Structure Matrix) の編集と分析を行うためのツールで、 **二値型(Binary)** と **数値型(Numeric)** の2種類のDSMを扱います。<br>
 以下にアプリケーションが提供する主な機能を示します。
 
 <table>
@@ -10,9 +10,9 @@
     </a></td>
     <td><ul>
         <li>アプリケーションを起動すると、最初に表示される画面です。
-        <li>DSMの種類を指定して、新規のDSMを編集するためのDSM Editorを起動することができます。
-        <li>ファイルを指定してDSM Editorを起動することができます。
-        <li>ファイルを指定してGraph Visualizerを起動することができます。
+        <li>DSMの種類を指定して、新規のDSMを編集するための **DSM Editor** を起動することができます。
+        <li>ファイルを指定して **DSM Editor** を起動することができます。
+        <li>ファイルを指定して **Graph Visualizer** を起動することができます。
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/2.-DSM-Editor">
         DSM Editor<p>
