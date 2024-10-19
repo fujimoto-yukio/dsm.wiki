@@ -25,8 +25,10 @@
         <li>セル編集モードでは、DSM要素の定義、属性編集とDSM要素間のフィード値を編集することができます。
         <li>マトリックス編集・解析モードでは、DSM行列に対する移動、並び替え、部分抽出等の操作と、DSMの順序付けやコミュニティ分析等の解析を行います。
 </ul></td></tr>
-<tr><td>Graph Visualizer<p>
-        <img width="350" alt="JUNG_Visualizer" src="https://github.com/user-attachments/assets/8f05070c-a52c-4224-90fc-a001fe77272f"></td>
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/Graph-Visualizer">
+        Graph Visualizer<p>
+        <img width="350" alt="JUNG_Visualizer" src="https://github.com/user-attachments/assets/8f05070c-a52c-4224-90fc-a001fe77272f">
+    </a></td>
     <td><ul>
         <li>DSM Editorで作成したDSMをネットワーク・グラフに描画します。
         <li>JUNC VisualizerとSmartGraph Visualizerの2種類のグラフ描画形式を選択することができます。
