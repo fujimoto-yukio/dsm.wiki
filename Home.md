@@ -6,7 +6,7 @@
 <tr><td>画面名</td><td>主な機能</td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/1.-DSM-Workbench">
         DSM Workbench<p>
-        <img width="350" alt="DSM_Workbench" src="https://github.com/user-attachments/assets/3a5b1046-a1e1-4e39-becb-4f85d694ca28">
+        <img width="350" alt="DsmWorkbench_about" src="https://github.com/user-attachments/assets/97c9ea4e-939f-43dd-903c-c032adbb8a4d">
     </a></td>
     <td><ul>
         <li>アプリケーションを起動すると、最初に表示される画面です。
@@ -16,7 +16,7 @@
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/2.-DSM-Editor">
         DSM Editor<p>
-        <img width="400" alt="DSM_Editor" src="https://github.com/user-attachments/assets/656d6380-f8f2-459b-8b35-56acef66148f">
+        <img width="400" alt="DsmEditor_about" src="https://github.com/user-attachments/assets/3ef7b050-5a07-4d42-8a3f-60297536979d">
     </a></td>
     <td><ul>
         <li>DSMの編集と分析を行うための画面です。
