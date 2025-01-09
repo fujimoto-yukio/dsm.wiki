@@ -1,5 +1,5 @@
 ## DSM Workbenchの概要
- **DSM Workbench** は、DSM (Design Structure Matrix) の編集と分析を行うためのツールで、 **二値型(Binary)** と **数値型(Numeric)** の2種類のDSMを扱います。<br>
+ **DSM Workbench** は、DSM (Design Structure Matrix) の編集と分析を行うためのツールで、 **二値型(Binary)** 、**数値型(Numeric)** 、**色型(Color)** の3種類のDSMを扱います。<br>
 以下にアプリケーションが提供する主な機能を示します。
 
 <table>
