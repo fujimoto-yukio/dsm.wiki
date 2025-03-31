@@ -1,6 +1,6 @@
 DSM Workbench Version 2.0として開発中の、新しいマトリックス管理機能を紹介します。
 - DMM(Domain Mapping Matrix)管理
-- MDM(multiple Domain Matrix)管理
+- MDM(Multiple Domain Matrix)管理
 ### DMM(Domain Mapping Matrix)管理
 - DMMを定義、編集するための`DMM Editor`を提供します。
 - `DMM Editor`は、DSMによって指定した二つのドメイン間の関係を定義します。
