@@ -11,16 +11,16 @@ DSM Workbench Version 2.0として開発中の、新しいマトリックス管�
 
 ### MDM(Multiple Domain Matrix)管理
 - MDMを定義、編集するための`MDM Editor`を提供します。
-- `MDM Editor`は、DSM、DMMの関係を定義することで、複数ドメイン全体の関係を定義します。
-- MDMを構成するDSM、DMMは、`DSM Editor`、`DMM Editor`で作成、保存したものを参照すること、または、`MDM Editor`内で定義することができます。
+- `MDM Editor`は、DSM、DMMの定義によって複数ドメインの関係を定義します。
+- MDMを構成するDSM、DMMは、`DSM Editor`、`DMM Editor`で作成、保存したものを参照、または`MDM Editor`内で定義することができます。
 - MDMを構成するDSM、DMMの関係値のタイプ（`Binary`、`Color`または`Numeric`）は同一にする必要があります。
 - MDM全体を一つのDSMとして出力することができます。
 <img width="1212" alt="image" src="https://github.com/user-attachments/assets/57ff3e0f-bc35-45a9-9e94-9806e9fb82c5" />
 
 ### DMM, MDMの定義例
 - `Function`、`Unit`の二つのドメインから成るMDMを定義します。
-- それぞれのドメインを、DSM `Function`、`Unit`として定義します。
-- ドメイン間の関係を、DMM `Function-Unit`として定義します。
+- それぞれのドメインを、DSM `Function`、`Component`として定義します。
+- ドメイン間の関係を、DMM `Function-Component`として定義します。
 - これらのDSM、DMMは、`MDM Editor`から`DSM Editor`、`DMM Editor`を起動し、編集することができます。
 - MDM全体の定義をDSM形式にして`DSM Editor`で参照することができます。
 <img width="2149" alt="image" src="https://github.com/user-attachments/assets/861b723b-24a7-42a6-b8f1-3681556b010f" />
