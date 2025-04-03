@@ -18,7 +18,7 @@ DSM Workbench Version 2.0として開発中の、新しいマトリックス管�
 <img width="1212" alt="image" src="https://github.com/user-attachments/assets/57ff3e0f-bc35-45a9-9e94-9806e9fb82c5" />
 
 ### DMM, MDMの定義例
-- `Function`、`Unit`の二つのドメインから成るMDMを定義します。
+- `Function`、`Component`の二つのドメインから成るMDMを定義します。
 - それぞれのドメインを、DSM `Function`、`Component`として定義します。
 - ドメイン間の関係を、DMM `Function-Component`として定義します。
 - これらのDSM、DMMは、`MDM Editor`から`DSM Editor`、`DMM Editor`を起動し、編集することができます。
