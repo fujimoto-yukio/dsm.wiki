@@ -29,5 +29,5 @@ DSM Workbench Version 2.0として開発中の、新しいマトリックス管�
 <img width="1615" alt="image" src="https://github.com/user-attachments/assets/dd5132f3-acc1-4f06-852c-15659bc07db3" />
 
 ### Graph Viewer
-- DSM定義の指定要素から影響を受ける要素の影響分析グラフを表示した例
+- DSMの指定要素から影響を受ける要素を表示する影響分析グラフ
 <img width="1349" alt="image" src="https://github.com/user-attachments/assets/ef930ca3-5a60-477e-83e8-173f073cc484" />
