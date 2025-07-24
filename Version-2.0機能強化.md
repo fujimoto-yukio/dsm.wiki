@@ -1,6 +1,8 @@
-DSM Workbench Version 2.0として開発中の、新しいマトリックス管理機能を紹介します。
+DSM Workbench Version 2.0として開発中の、新しいマトリックス管理機能とグラフ表示機能を紹介します。
 - DMM(Domain Mapping Matrix)管理
 - MDM(Multiple Domain Matrix)管理
+- Graph Viewer（グラフ表示機能）
+
 ### DMM(Domain Mapping Matrix)管理
 - DMMを定義、編集するための`DMM Editor`を提供します。
 - `DMM Editor`は、DSMによって指定した二つのドメイン間の関係を定義します。
@@ -25,3 +27,7 @@ DSM Workbench Version 2.0として開発中の、新しいマトリックス管�
 - MDM全体の定義をDSM形式にして`DSM Editor`で参照することができます。
 <img width="2149" alt="image" src="https://github.com/user-attachments/assets/861b723b-24a7-42a6-b8f1-3681556b010f" />
 <img width="1615" alt="image" src="https://github.com/user-attachments/assets/dd5132f3-acc1-4f06-852c-15659bc07db3" />
+
+### Graph Viewer
+- DSM定義の指定要素から影響を受ける要素の影響分析グラフを表示した例
+<img width="1399" height="1223" alt="image" src="https://github.com/user-attachments/assets/85faab87-874e-496a-99fd-52ca34344d72" />
