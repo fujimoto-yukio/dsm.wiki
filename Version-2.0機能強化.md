@@ -30,4 +30,4 @@ DSM Workbench Version 2.0として開発中の、新しいマトリックス管�
 
 ### Graph Viewer
 - DSM定義の指定要素から影響を受ける要素の影響分析グラフを表示した例
-<img width="1399" alt="image" src="https://github.com/user-attachments/assets/85faab87-874e-496a-99fd-52ca34344d72" />
+<img width="1349" alt="image" src="https://github.com/user-attachments/assets/ef930ca3-5a60-477e-83e8-173f073cc484" />
