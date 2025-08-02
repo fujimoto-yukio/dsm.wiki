@@ -16,7 +16,7 @@
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/2.-DSM-Editor">
         DSM Editor<p>
-        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/3ef7b050-5a07-4d42-8a3f-60297536979d">
+        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/e69418f5-5ff0-4260-91b3-c8bb98c73316">
     </a></td>
     <td><ul>
         <li>DSMの編集と分析を行うための画面です。
@@ -28,7 +28,7 @@
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/3.-DSM-Viewer">
         DSM Viewer<p>
-        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/3ef7b050-5a07-4d42-8a3f-60297536979d">
+        <img width="300" alt="DSM Viewer" src="https://github.com/user-attachments/assets/4332ba35-243a-43cd-b7f7-166497cfbb7b">
     </a></td>
     <td><ul>
         <li>DSM Editorのセル編集モードを無効化した参照・分析専用画面です。
@@ -38,7 +38,7 @@
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/4.-DMM-Editor">
         DMM Editor<p>
-        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/3ef7b050-5a07-4d42-8a3f-60297536979d">
+        <img width="300" alt="DSM Editor" src="https://github.com/user-attachments/assets/a011556a-22e6-439e-b536-311bb60a5459">
     </a></td>
     <td><ul>
         <li>異なるドメイン間の関係であるDMMの編集を行うための画面です。
@@ -48,7 +48,7 @@
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/5.-MDM-Editor">
         MDM Editor<p>
-        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/3ef7b050-5a07-4d42-8a3f-60297536979d">
+        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/2d78b8a2-cda5-4f63-b6f1-d89fb1480cbf">
     </a></td>
     <td><ul>
         <li>複数ドメインで構成されるMDM（Multiple Domain Matrix）の編集を行うための画面です。
@@ -58,11 +58,16 @@
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/6.-Graph-Viewer">
         Graph Viewer<p>
-        <img width="350" alt="JUNG Visualizer" src="https://github.com/user-attachments/assets/8f05070c-a52c-4224-90fc-a001fe77272f">
+        <img width="400" alt="JUNG Visualizer" src="https://github.com/user-attachments/assets/ef6dfd70-b9e0-433d-98f3-635e69785799">
     </a></td>
     <td><ul>
-        <li>DSM Editorで作成したDSMをネットワーク・グラフに描画します。
-        <li>JUNC VisualizerとSmartGraph Visualizerの2種類のグラフ描画形式を選択することができます。
+        <li>DSMまたはDMM全体の関係を表示する関係グラフと、特定の要素との関係を表示する影響分析グラフの2種類のグラフが描画できます。
+        <li>ネットワーク・グラフのレイアウトは、レイアウトアルゴリズムによって指定します。
+        <li>グラフ描画要素の一覧を属性テーブルに表示し、テーブル上で選択された要素は、グラフ上でハイライトされます。
+        <li>影響分析グラフはツリーテーブル定式の属性テーブルで、ツリー構成を開く・閉じるができます。
+        <li>ノードの形状と表示するノード属性、エッジの形状と表示するエッジ属性を指定することができます。
+        <li>マウス操作によって、ノードを選択、移動することができます。グラフ上で選択されたノードは、属性テーブル上でハイライトされます。
+        <li>マウス操作によって、画面を移動（パン）、拡大、縮小することができます。
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/4.-Preference-Dialog">
         Preference Dialog<p>
