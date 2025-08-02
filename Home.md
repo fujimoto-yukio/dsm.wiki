@@ -6,7 +6,7 @@
 <tr><td>画面名</td><td>主な機能</td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/1.-DSM-Workbench">
         DSM Workbench<p>
-        <img width="350" alt="DSM Workbench" src="https://github.com/user-attachments/assets/97c9ea4e-939f-43dd-903c-c032adbb8a4d">
+        <img width="350" alt="DSM Workbench" src="https://github.com/user-attachments/assets/ae2cc1ef-1462-4cab-932d-f11671248ecd">
     </a></td>
     <td><ul>
         <li>アプリケーションを起動すると、最初に表示される画面です。
