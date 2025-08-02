@@ -26,8 +26,38 @@
         <li>セル編集モードでは、DSM要素の定義、属性編集とDSM要素間のフィード値を編集することができます。
         <li>作成したDSMの情報は、ファイルまたはMDMに保存することができます。
 </ul></td></tr>
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/3.-DSM-Viewer">
+        DSM Viewer<p>
+        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/3ef7b050-5a07-4d42-8a3f-60297536979d">
+    </a></td>
+    <td><ul>
+        <li>DSM Editorのセル編集モードを無効化した参照・分析専用画面です。
+        <li>二値型(Binary), 数値型(Numeric), 色型(Color) の3つの関係タイプがあります。
+        <li>対称(Symmetry), 非対称(Non-Symmetry) の2つのマトリックス形式があります。
+        <li>作成したDSMの情報は、MDMに保存することができます。
+</ul></td></tr>
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/4.-DMM-Editor">
+        DMM Editor<p>
+        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/3ef7b050-5a07-4d42-8a3f-60297536979d">
+    </a></td>
+    <td><ul>
+        <li>異なるドメイン間の関係であるDMMの編集を行うための画面です。
+        <li>二値型(Binary), 数値型(Numeric), 色型(Color) の3つの関係タイプがあります。
+        <li>セル編集モードとマトリックス編集モード の2つの操作モードがあります。
+        <li> 作成したDMMの情報は、ファイルまたはMDMに保存することができます。
+</ul></td></tr>
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/5.-MDM-Editor">
+        MDM Editor<p>
+        <img width="400" alt="DSM Editor" src="https://github.com/user-attachments/assets/3ef7b050-5a07-4d42-8a3f-60297536979d">
+    </a></td>
+    <td><ul>
+        <li>複数ドメインで構成されるMDM（Multiple Domain Matrix）の編集を行うための画面です。
+        <li>二値型(Binary), 数値型(Numeric), 色型(Color) の3つの関係タイプがあります。
+        <li>対称(Symmetry), 非対称(Non-Symmetry) の2つのマトリックス形式があります。
+        <li> 作成したMDMの情報は、ファイルに保存することができます。
+</ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/6.-Graph-Viewer">
-        Graph Visualizer<p>
+        Graph Viewer<p>
         <img width="350" alt="JUNG Visualizer" src="https://github.com/user-attachments/assets/8f05070c-a52c-4224-90fc-a001fe77272f">
     </a></td>
     <td><ul>
