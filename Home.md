@@ -68,7 +68,7 @@
         <li>ノードの形状と表示するノード属性、エッジの形状と表示するエッジ属性を指定することができます。
         <li>マウス操作によって、画面を移動（パン）、拡大、縮小することができます。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/4.-Preference-Dialog">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/7.-Preference-Dialog">
         Preference Dialog<p>
         <img width="400" alt="Preference Dialog" src="https://github.com/user-attachments/assets/58597c70-de6f-4052-898e-ba124dfcac75">
     </a></td>
@@ -76,7 +76,7 @@
         <li>DSM Workbenchの各種設定値を管理します。
         <li> 設定値はユーザ毎に保存されます。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/5.-Information-Dialog">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/8.-Information-Dialog">
         Information Dialog<p>
         <img width="400" alt="Information Dialog" src="https://github.com/user-attachments/assets/00e38c36-ec01-447a-8cfa-1825395ae448">
     </a></td>
