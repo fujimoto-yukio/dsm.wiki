@@ -1,5 +1,5 @@
 ## DSM Workbenchの概要
- **DSM Workbench** は、DSM (Design Structure Matrix) の編集と分析を行うためのツールで、 **二値型(Binary)** 、**数値型(Numeric)** 、**色型(Color)** の3種類のDSMを扱います。<br>
+ **DSM Workbench** は、DSM(Design Structure Matrix), DMM(Domain Mapping Matrix), MDM(Multiple Domain Matrix) の編集と分析を行うためのツールで、 **二値型(Binary)** 、**数値型(Numeric)** 、**色型(Color)** の3種類の関係を扱います。<br>
 以下にアプリケーションが提供する主な機能を示します。
 
 <table>
@@ -10,9 +10,9 @@
     </a></td>
     <td><ul>
         <li>アプリケーションを起動すると、最初に表示される画面です。
-        <li>DSMの形式を指定して、新規のDSMを編集するためのDSM Editorを起動することができます。
-        <li>ファイルを指定してDSM Editorを起動することができます。
-        <li>ファイルを指定してGraph Visualizerを起動することができます。
+        <li>形式を指定して、新規の DSM Editor, DMM Editor, MDM Editor を起動することができます。
+        <li>ファイルを指定して、新規の DSM Editor, DMM Editor, MDM Editor を起動することができます。
+        <li>ファイルを指定して、 Graph Viewer を起動することができます。
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/2.-DSM-Editor">
         DSM Editor<p>
@@ -61,12 +61,11 @@
         <img width="400" alt="JUNG Visualizer" src="https://github.com/user-attachments/assets/ef6dfd70-b9e0-433d-98f3-635e69785799">
     </a></td>
     <td><ul>
-        <li>DSMまたはDMM全体の関係を表示する関係グラフと、特定の要素との関係を表示する影響分析グラフの2種類のグラフが描画できます。
+        <li>DSMまたはDMMをネットワークグラフで表示します。
+        <li>定義全体の関係を表示する関係グラフと、特定の要素との関係を表示する影響分析グラフの2種類のグラフを描画します。
         <li>ネットワーク・グラフのレイアウトは、レイアウトアルゴリズムによって指定します。
-        <li>グラフ描画要素の一覧を属性テーブルに表示し、テーブル上で選択された要素は、グラフ上でハイライトされます。
         <li>影響分析グラフはツリーテーブル定式の属性テーブルで、ツリー構成を開く・閉じるができます。
         <li>ノードの形状と表示するノード属性、エッジの形状と表示するエッジ属性を指定することができます。
-        <li>マウス操作によって、ノードを選択、移動することができます。グラフ上で選択されたノードは、属性テーブル上でハイライトされます。
         <li>マウス操作によって、画面を移動（パン）、拡大、縮小することができます。
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/4.-Preference-Dialog">
