@@ -20,12 +20,13 @@
     </a></td>
     <td><ul>
         <li>DSMの編集と分析を行うための画面です。
-        <li>二値型(Binary)と数値型(Numeric)の2つのDSM形式を取り扱います。
+        <li>二値型(Binary), 数値型(Numeric), 色型(Color) の3つの関係タイプがあります。
+        <li>対称(Symmetry), 非対称(Non-Symmetry) の2つのマトリックス形式があります。
         <li>セル編集モードとマトリックス編集・解析モードの2つの操作モードがあります。
         <li>セル編集モードでは、DSM要素の定義、属性編集とDSM要素間のフィード値を編集することができます。
-        <li>マトリックス編集・解析モードでは、DSM行列に対する移動、並び替え、部分抽出等の操作と、DSMの順序付けやコミュニティ分析等の解析を行います。
+        <li>作成したDSMの情報は、ファイルまたはMDMに保存することができます。
 </ul></td></tr>
-<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/3.-Graph-Visualizer">
+<tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/6.-Graph-Viewer">
         Graph Visualizer<p>
         <img width="350" alt="JUNG Visualizer" src="https://github.com/user-attachments/assets/8f05070c-a52c-4224-90fc-a001fe77272f">
     </a></td>
