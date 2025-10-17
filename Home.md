@@ -55,9 +55,9 @@
         <li>複数ドメインで構成されるMDMの編集を行うための画面です。
         <li>二値型(Binary), 数値型(Numeric), 色型(Color) の3つの関係タイプがあります。
         <li>対称(Symmetry), 非対称(Non-Symmetry) の2つのマトリックス形式があります。
-        <li>**QFDテンプレート** によって、QFDを定義することができます。
-        <li>QFDの定義を **プロセスDSM** に変換して、**DSM Viewer** で参照、分析することができます。
-        <li> 作成したMDMの情報は、ファイルに保存することができます。
+        <li>QFDテンプレートによって、QFDを定義することができます。
+        <li>QFDの定義をプロセスDSMに変換して、DSM Viewerで参照、分析することができます。
+        <li>作成したMDMの情報は、ファイルに保存することができます。
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/6.-Graph-Viewer">
         Graph Viewer<p>
@@ -78,7 +78,7 @@
     </a></td>
     <td><ul>
         <li>DSM Workbenchの各種設定値を管理します。
-        <li> 設定値はユーザ毎に保存されます。
+        <li>設定値はユーザ毎に保存されます。
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/8.-Information-Dialog">
         Information Dialog<p>
