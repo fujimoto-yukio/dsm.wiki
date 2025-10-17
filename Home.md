@@ -23,7 +23,7 @@
         <li>二値型(Binary), 数値型(Numeric), 色型(Color) の3つの関係タイプがあります。
         <li>対称(Symmetry), 非対称(Non-Symmetry) の2つのマトリックス形式があります。
         <li>セル編集モードとマトリックス編集・解析モードの2つの操作モードがあります。
-        <li>セル編集モードでは、DSM要素の定義、属性編集とDSM要素間のフィード値を編集することができます。
+        <li>セル編集モードでは、DSM要素の定義、属性編集とDSM要素間の関係値を編集することができます。
         <li>作成したDSMの情報は、ファイルまたはMDMに保存することができます。
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/3.-DSM-Viewer">
