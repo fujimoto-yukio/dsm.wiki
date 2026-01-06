@@ -61,11 +61,10 @@
 </ul></td></tr>
 <tr><td><a href="https://github.com/fujimoto-yukio/dsm/wiki/6.-Graph-Viewer">
         Graph Viewer<p>
-　　　　　<img width="400" alt="Graph Viewer" src="https://github.com/user-attachments/assets/ac1194fb-834b-4d00-a8ed-92d74e4126a0" />
-
+        <img width="400" alt="Graph Viewer" src="https://github.com/user-attachments/assets/ac1194fb-834b-4d00-a8ed-92d74e4126a0" />
     </a></td>
     <td><ul>
-        <li>DSM、DMMまたはMDMをネットワークグラフで表示します。
+        <li>DSM、DMMまたはMDMをグラフ表示します。
         <li>定義全体の関係を表示するネットワークグラフ、特定の要素との関係を表示する影響分析グラフ、MDMのドメイン間の関係を表示するドメイン連携階層の3種類のグラフを描画します。
         <li>対称マトリックスのDSM、MDMは、無向グラフとして描画することができます。
         <li>グラフのレイアウトは、レイアウトアルゴリズムによって指定します。
